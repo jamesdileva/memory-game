@@ -19,8 +19,10 @@ import {
 import { generateRound, type GeneratedRound } from "../engine/wordGenerator";
 import { computeScore, gradeRound } from "../engine/grader";
 import { applyRoundResult } from "../engine/streakLadder";
+import { computeTimingBonus } from "../engine/rhythmAudio";
 import { StudyReveal } from "./StudyReveal";
 import { RecallInput } from "./RecallInput";
+import { NoteHighwayCanvas } from "./NoteHighwayCanvas";
 import { FeedbackPanel, type RoundFeedback } from "./FeedbackPanel";
 
 const FATIGUE_ROUND_THRESHOLD = 15;
@@ -140,11 +142,15 @@ export function GameScreen({
           recallStartRef.current !== null
             ? Math.max(0, Math.round(performance.now() - recallStartRef.current))
             : null;
-        const score = computeScore(
+        const baseScore = computeScore(
           correctCount,
           targets.length,
           cleanStreakRef.current,
         );
+        const score =
+          mode === "highway"
+            ? baseScore + computeTimingBonus(recallMs, targets.length)
+            : baseScore;
 
         let ladderNote: string | null = null;
         let nextWordCount = targets.length;
@@ -306,7 +312,11 @@ export function GameScreen({
     <header className="flex items-center justify-between px-6 pt-4">
       <span data-testid="hud-round" className="text-sm text-arcade-muted">
         Round {phase === "feedback" ? roundNumber : roundNumber + 1} ·{" "}
-        {mode === "ladder" ? "Streak Ladder" : `${round.targets.length}-word`}
+        {mode === "ladder"
+          ? "Streak Ladder"
+          : mode === "highway"
+            ? "Note Highway"
+            : `${round.targets.length}-word`}
       </span>
       <button
         type="button"
@@ -324,14 +334,22 @@ export function GameScreen({
       <div className="flex min-h-screen flex-col">
         {header}
         <div className="flex-1">
-          <StudyReveal
-            words={round.targets.map((t) => t.word)}
-            studySecondsPerWord={settings.studySecondsPerWord}
-            lookAwaySeconds={settings.lookAwaySeconds}
-            sayAloudPrompt={settings.sayAloudPrompt}
-            pairGrouping={settings.pairGroupingGuides}
-            onComplete={handleStudyComplete}
-          />
+          {mode === "highway" ? (
+            <NoteHighwayCanvas
+              words={round.targets.map((t) => t.word)}
+              sayAloudPrompt={settings.sayAloudPrompt}
+              onComplete={handleStudyComplete}
+            />
+          ) : (
+            <StudyReveal
+              words={round.targets.map((t) => t.word)}
+              studySecondsPerWord={settings.studySecondsPerWord}
+              lookAwaySeconds={settings.lookAwaySeconds}
+              sayAloudPrompt={settings.sayAloudPrompt}
+              pairGrouping={settings.pairGroupingGuides}
+              onComplete={handleStudyComplete}
+            />
+          )}
         </div>
       </div>
     );

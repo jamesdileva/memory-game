@@ -4,10 +4,11 @@ import type { AppSettings, WordBank } from "./types/game";
 import { ensureInitialized, getSettings } from "./db/repository";
 import { ModeSelector, type GameConfig } from "./components/ModeSelector";
 import { GameScreen } from "./components/GameScreen";
+import { StatsDashboard } from "./components/StatsDashboard";
 
 const wordBank = wordBankJson as unknown as WordBank;
 
-type Screen = "boot" | "menu" | "game";
+type Screen = "boot" | "menu" | "game" | "stats";
 
 function App() {
   const [screen, setScreen] = useState<Screen>("boot");
@@ -46,6 +47,10 @@ function App() {
     );
   }
 
+  if (screen === "stats" && settings) {
+    return <StatsDashboard onBack={() => setScreen("menu")} />;
+  }
+
   if (screen === "menu" && settings) {
     return (
       <ModeSelector
@@ -54,6 +59,7 @@ function App() {
           setConfig(next);
           setScreen("game");
         }}
+        onShowStats={() => setScreen("stats")}
       />
     );
   }

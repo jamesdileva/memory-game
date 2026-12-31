@@ -10,6 +10,7 @@ export interface GameConfig {
 export interface ModeSelectorProps {
   settings: AppSettings;
   onStart: (config: GameConfig) => void;
+  onShowStats?: () => void;
 }
 
 interface ModeOption {
@@ -52,14 +53,14 @@ const MODE_OPTIONS: ModeOption[] = [
   {
     mode: "highway",
     label: "Note Highway",
-    description: "Rhythm-based recall. Coming in Sprint 5.",
-    wordCount: null,
-    available: false,
+    description: "Rhythm-based recall. Words ride the beat — catch every strike.",
+    wordCount: 3,
+    available: true,
   },
   {
     mode: "warmup",
     label: "Real-Life Practice",
-    description: "Names, errands, instructions. Coming in Sprint 5.",
+    description: "Names, errands, instructions. Coming soon.",
     wordCount: null,
     available: false,
   },
@@ -73,7 +74,7 @@ const INPUT_STYLES: { style: InputStyle; label: string; available: boolean }[] =
     { style: "voice", label: "Voice (soon)", available: false },
   ];
 
-export function ModeSelector({ settings, onStart }: ModeSelectorProps) {
+export function ModeSelector({ settings, onStart, onShowStats }: ModeSelectorProps) {
   const [mode, setMode] = useState<Mode>("sprint_4");
   const [inputStyle, setInputStyle] = useState<InputStyle>(
     settings.preferredInputStyle === "voice"
@@ -152,20 +153,32 @@ export function ModeSelector({ settings, onStart }: ModeSelectorProps) {
         </div>
       </section>
 
-      <button
-        type="button"
-        data-testid="start-game"
-        onClick={() =>
-          onStart({
-            mode,
-            wordCount: selected?.wordCount ?? 3,
-            inputStyle,
-          })
-        }
-        className="rounded-lg bg-arcade-accent px-6 py-4 text-xl font-bold text-white transition hover:brightness-110"
-      >
-        Start
-      </button>
+      <div className="flex gap-3">
+        <button
+          type="button"
+          data-testid="start-game"
+          onClick={() =>
+            onStart({
+              mode,
+              wordCount: selected?.wordCount ?? 3,
+              inputStyle,
+            })
+          }
+          className="flex-1 rounded-lg bg-arcade-accent px-6 py-4 text-xl font-bold text-white transition hover:brightness-110"
+        >
+          Start
+        </button>
+        {onShowStats && (
+          <button
+            type="button"
+            data-testid="show-stats"
+            onClick={onShowStats}
+            className="rounded-lg border border-arcade-accent/40 px-6 py-4 text-xl font-bold text-arcade-accent transition hover:border-arcade-accent"
+          >
+            Stats
+          </button>
+        )}
+      </div>
     </div>
   );
 }

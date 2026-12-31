@@ -147,6 +147,54 @@ describe("GameScreen", () => {
     expect(readStudyWords(3)).toHaveLength(3);
   });
 
+  it("plays a full Note Highway round with the rhythm timing bonus", async () => {
+    render(
+      <GameScreen
+        mode="highway"
+        wordCount={3}
+        inputStyle="prefix"
+        settings={settings}
+        bank={bank}
+        onExit={vi.fn()}
+      />,
+    );
+    await flush();
+
+    expect(createSession).toHaveBeenCalledWith("highway", "prefix");
+    expect(screen.getByTestId("note-highway")).toHaveAttribute(
+      "data-phase",
+      "highway",
+    );
+    expect(screen.getByTestId("hud-round")).toHaveTextContent("Note Highway");
+
+    const targets = [0, 1, 2].map((i) =>
+      (screen.getByTestId(`highway-word-${i}`).textContent ?? "").trim(),
+    );
+    expect(new Set(targets).size).toBe(3);
+
+    // 3 words x 3 beats + 4-beat bridge at 85 BPM -> recall phase
+    const wordMs = 3 * (60000 / 85);
+    advance(Math.ceil(3 * wordMs + 4 * (wordMs / 3)) + 10);
+    expect(screen.getByTestId("recall-text")).toBeInTheDocument();
+
+    submitAllTargets(targets);
+    await flush();
+
+    expect(screen.getByTestId("feedback-panel")).toBeInTheDocument();
+    expect(screen.getByTestId("feedback-score")).toHaveTextContent("+110 pts");
+    expect(insertRound).toHaveBeenCalledTimes(1);
+    expect(insertRound).toHaveBeenCalledWith(
+      expect.objectContaining({
+        sessionId: 7,
+        mode: "highway",
+        wordCount: 3,
+        correctCount: 3,
+        isCleanSweep: true,
+        score: 110,
+      }),
+    );
+  });
+
   it("shows an error state when the session cannot be created", async () => {
     const onExit = vi.fn();
     vi.mocked(createSession).mockRejectedValueOnce(new Error("db offline"));
