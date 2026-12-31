@@ -60,9 +60,9 @@ const MODE_OPTIONS: ModeOption[] = [
   {
     mode: "warmup",
     label: "Real-Life Practice",
-    description: "Names, errands, instructions. Coming soon.",
+    description: "Names, errands, instructions. Recall on a spaced schedule.",
     wordCount: null,
-    available: false,
+    available: true,
   },
 ];
 

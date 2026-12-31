@@ -1,14 +1,20 @@
 import Database from "@tauri-apps/plugin-sql";
+import { isDue, parseDueMs, scheduleAfterReview } from "../engine/scheduler";
 import type {
   AppSettings,
+  Drill,
   InputStyle,
   LadderState,
   LifetimeStats,
   Mode,
   NewRound,
+  ReviewItemRow,
   RoundRecord,
   SlotAccuracy,
 } from "../types/game";
+import { STARTER_REVIEW_ITEMS } from "./starterDrills";
+
+const MAX_DUE_BATCH = 10;
 
 const DB_URL = "sqlite:memory_arcade.db";
 
@@ -30,6 +36,7 @@ export async function ensureInitialized(): Promise<void> {
   if (style === null) {
     await setSetting("preferred_input_style", "prefix");
   }
+  await ensureStarterReviewItems();
 }
 
 interface UserStateRow {
@@ -347,4 +354,86 @@ export async function getAccuracyByInputStyle(): Promise<
     out[row.input_style].correct += row.correct_count;
   }
   return out;
+}
+
+interface ReviewItemDbRow {
+  id: number;
+  drill: string;
+  prompt: string;
+  answer: string;
+  interval_days: number;
+  due_at: string;
+  lapses: number;
+}
+
+const REVIEW_ITEM_COLUMNS = "id, drill, prompt, answer, interval_days, due_at, lapses";
+
+function mapReviewItem(row: ReviewItemDbRow): ReviewItemRow {
+  return {
+    id: row.id,
+    drill: row.drill as Drill,
+    prompt: row.prompt,
+    answer: row.answer,
+    intervalDays: row.interval_days,
+    dueAt: row.due_at,
+    lapses: row.lapses,
+  };
+}
+
+export async function ensureStarterReviewItems(): Promise<void> {
+  const db = await getDb();
+  const rows = await db.select<{ total: number }[]>(
+    "SELECT COUNT(*) AS total FROM review_items",
+  );
+  if ((rows[0]?.total ?? 0) > 0) return;
+  for (const item of STARTER_REVIEW_ITEMS) {
+    await db.execute(
+      "INSERT INTO review_items (drill, prompt, answer) VALUES ($1, $2, $3)",
+      [item.drill, item.prompt, item.answer],
+    );
+  }
+}
+
+export async function listDueReviewItems(
+  nowIso?: string,
+): Promise<ReviewItemRow[]> {
+  const db = await getDb();
+  const rows = await db.select<ReviewItemDbRow[]>(
+    `SELECT ${REVIEW_ITEM_COLUMNS} FROM review_items`,
+  );
+  const nowMs = nowIso === undefined ? Date.now() : Date.parse(nowIso);
+  return rows
+    .map(mapReviewItem)
+    .filter((item) => isDue(item.dueAt, nowMs))
+    .sort((a, b) => {
+      const dueDiff = parseDueMs(a.dueAt) - parseDueMs(b.dueAt);
+      return dueDiff !== 0 ? dueDiff : a.id - b.id;
+    })
+    .slice(0, MAX_DUE_BATCH);
+}
+
+export async function recordReview(
+  itemId: number,
+  wasCorrect: boolean,
+  nowIso?: string,
+): Promise<ReviewItemRow> {
+  const db = await getDb();
+  const rows = await db.select<ReviewItemDbRow[]>(
+    `SELECT ${REVIEW_ITEM_COLUMNS} FROM review_items WHERE id = $1`,
+    [itemId],
+  );
+  const row = rows[0];
+  if (!row) throw new Error(`review item ${itemId} not found`);
+  const item = mapReviewItem(row);
+  const nowMs = nowIso === undefined ? Date.now() : Date.parse(nowIso);
+  const next = scheduleAfterReview(item, wasCorrect, nowMs);
+  await db.execute(
+    "INSERT INTO reviews (item_id, reviewed_at, was_correct) VALUES ($1, $2, $3)",
+    [itemId, new Date(nowMs).toISOString(), wasCorrect ? 1 : 0],
+  );
+  await db.execute(
+    "UPDATE review_items SET interval_days = $2, due_at = $3, lapses = $4 WHERE id = $1",
+    [itemId, next.intervalDays, next.dueAt, next.lapses],
+  );
+  return { ...item, ...next };
 }

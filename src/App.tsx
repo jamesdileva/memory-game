@@ -4,6 +4,7 @@ import type { AppSettings, WordBank } from "./types/game";
 import { ensureInitialized, getSettings } from "./db/repository";
 import { ModeSelector, type GameConfig } from "./components/ModeSelector";
 import { GameScreen } from "./components/GameScreen";
+import { RealLifeDrill } from "./components/RealLifeDrill";
 import { StatsDashboard } from "./components/StatsDashboard";
 
 const wordBank = wordBankJson as unknown as WordBank;
@@ -33,6 +34,16 @@ function App() {
       cancelled = true;
     };
   }, []);
+
+  if (screen === "game" && config && settings && config.mode === "warmup") {
+    return (
+      <RealLifeDrill
+        settings={settings}
+        inputStyle={config.inputStyle}
+        onExit={() => setScreen("menu")}
+      />
+    );
+  }
 
   if (screen === "game" && config && settings) {
     return (
