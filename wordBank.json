@@ -1,0 +1,2069 @@
+{
+  "version": "1.1.0",
+  "description": "High-imageability concrete noun dataset with category, phonetic onset/rhyme, and 3-letter prefix tags for Working Memory Arcade.",
+  "categories": [
+    "animal",
+    "food",
+    "instrument",
+    "vehicle",
+    "landmark_nature",
+    "tool_object",
+    "apparel_gear",
+    "character"
+  ],
+  "total_words": 228,
+  "words": [
+    {
+      "id": 1,
+      "word": "penguin",
+      "category": "animal",
+      "onset": "p",
+      "rhyme": "in",
+      "length": 7,
+      "prefix3": "pen"
+    },
+    {
+      "id": 2,
+      "word": "flamingo",
+      "category": "animal",
+      "onset": "fl",
+      "rhyme": "o",
+      "length": 8,
+      "prefix3": "fla"
+    },
+    {
+      "id": 3,
+      "word": "octopus",
+      "category": "animal",
+      "onset": "o",
+      "rhyme": "us",
+      "length": 7,
+      "prefix3": "oct"
+    },
+    {
+      "id": 4,
+      "word": "kangaroo",
+      "category": "animal",
+      "onset": "k",
+      "rhyme": "oo",
+      "length": 8,
+      "prefix3": "kan"
+    },
+    {
+      "id": 5,
+      "word": "alligator",
+      "category": "animal",
+      "onset": "a",
+      "rhyme": "or",
+      "length": 9,
+      "prefix3": "all"
+    },
+    {
+      "id": 6,
+      "word": "gorilla",
+      "category": "animal",
+      "onset": "g",
+      "rhyme": "a",
+      "length": 7,
+      "prefix3": "gor"
+    },
+    {
+      "id": 7,
+      "word": "hamster",
+      "category": "animal",
+      "onset": "h",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "ham"
+    },
+    {
+      "id": 8,
+      "word": "elephant",
+      "category": "animal",
+      "onset": "e",
+      "rhyme": "ant",
+      "length": 8,
+      "prefix3": "ele"
+    },
+    {
+      "id": 9,
+      "word": "turtle",
+      "category": "animal",
+      "onset": "t",
+      "rhyme": "le",
+      "length": 6,
+      "prefix3": "tur"
+    },
+    {
+      "id": 10,
+      "word": "dragon",
+      "category": "animal",
+      "onset": "dr",
+      "rhyme": "on",
+      "length": 6,
+      "prefix3": "dra"
+    },
+    {
+      "id": 11,
+      "word": "walrus",
+      "category": "animal",
+      "onset": "w",
+      "rhyme": "us",
+      "length": 6,
+      "prefix3": "wal"
+    },
+    {
+      "id": 12,
+      "word": "chameleon",
+      "category": "animal",
+      "onset": "k",
+      "rhyme": "on",
+      "length": 9,
+      "prefix3": "cha"
+    },
+    {
+      "id": 13,
+      "word": "bison",
+      "category": "animal",
+      "onset": "b",
+      "rhyme": "on",
+      "length": 5,
+      "prefix3": "bis"
+    },
+    {
+      "id": 14,
+      "word": "pelican",
+      "category": "animal",
+      "onset": "p",
+      "rhyme": "an",
+      "length": 7,
+      "prefix3": "pel"
+    },
+    {
+      "id": 15,
+      "word": "peacock",
+      "category": "animal",
+      "onset": "p",
+      "rhyme": "ock",
+      "length": 7,
+      "prefix3": "pea"
+    },
+    {
+      "id": 16,
+      "word": "hedgehog",
+      "category": "animal",
+      "onset": "h",
+      "rhyme": "og",
+      "length": 8,
+      "prefix3": "hed"
+    },
+    {
+      "id": 17,
+      "word": "badger",
+      "category": "animal",
+      "onset": "b",
+      "rhyme": "er",
+      "length": 6,
+      "prefix3": "bad"
+    },
+    {
+      "id": 18,
+      "word": "raccoon",
+      "category": "animal",
+      "onset": "r",
+      "rhyme": "oon",
+      "length": 7,
+      "prefix3": "rac"
+    },
+    {
+      "id": 19,
+      "word": "armadillo",
+      "category": "animal",
+      "onset": "a",
+      "rhyme": "o",
+      "length": 9,
+      "prefix3": "arm"
+    },
+    {
+      "id": 20,
+      "word": "panda",
+      "category": "animal",
+      "onset": "p",
+      "rhyme": "a",
+      "length": 5,
+      "prefix3": "pan"
+    },
+    {
+      "id": 21,
+      "word": "lobster",
+      "category": "animal",
+      "onset": "l",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "lob"
+    },
+    {
+      "id": 22,
+      "word": "falcon",
+      "category": "animal",
+      "onset": "f",
+      "rhyme": "on",
+      "length": 6,
+      "prefix3": "fal"
+    },
+    {
+      "id": 23,
+      "word": "narwhal",
+      "category": "animal",
+      "onset": "n",
+      "rhyme": "al",
+      "length": 7,
+      "prefix3": "nar"
+    },
+    {
+      "id": 24,
+      "word": "platypus",
+      "category": "animal",
+      "onset": "pl",
+      "rhyme": "us",
+      "length": 8,
+      "prefix3": "pla"
+    },
+    {
+      "id": 25,
+      "word": "scorpion",
+      "category": "animal",
+      "onset": "sk",
+      "rhyme": "on",
+      "length": 8,
+      "prefix3": "sco"
+    },
+    {
+      "id": 26,
+      "word": "waffle",
+      "category": "food",
+      "onset": "w",
+      "rhyme": "le",
+      "length": 6,
+      "prefix3": "waf"
+    },
+    {
+      "id": 27,
+      "word": "avocado",
+      "category": "food",
+      "onset": "a",
+      "rhyme": "o",
+      "length": 7,
+      "prefix3": "avo"
+    },
+    {
+      "id": 28,
+      "word": "donut",
+      "category": "food",
+      "onset": "d",
+      "rhyme": "ut",
+      "length": 5,
+      "prefix3": "don"
+    },
+    {
+      "id": 29,
+      "word": "pretzel",
+      "category": "food",
+      "onset": "pr",
+      "rhyme": "el",
+      "length": 7,
+      "prefix3": "pre"
+    },
+    {
+      "id": 30,
+      "word": "pineapple",
+      "category": "food",
+      "onset": "p",
+      "rhyme": "le",
+      "length": 9,
+      "prefix3": "pin"
+    },
+    {
+      "id": 31,
+      "word": "broccoli",
+      "category": "food",
+      "onset": "br",
+      "rhyme": "i",
+      "length": 8,
+      "prefix3": "bro"
+    },
+    {
+      "id": 32,
+      "word": "taco",
+      "category": "food",
+      "onset": "t",
+      "rhyme": "o",
+      "length": 4,
+      "prefix3": "tac"
+    },
+    {
+      "id": 33,
+      "word": "pizza",
+      "category": "food",
+      "onset": "p",
+      "rhyme": "a",
+      "length": 5,
+      "prefix3": "piz"
+    },
+    {
+      "id": 34,
+      "word": "pancake",
+      "category": "food",
+      "onset": "p",
+      "rhyme": "ake",
+      "length": 7,
+      "prefix3": "pan"
+    },
+    {
+      "id": 35,
+      "word": "spaghetti",
+      "category": "food",
+      "onset": "sp",
+      "rhyme": "i",
+      "length": 9,
+      "prefix3": "spa"
+    },
+    {
+      "id": 36,
+      "word": "cheeseburger",
+      "category": "food",
+      "onset": "ch",
+      "rhyme": "er",
+      "length": 12,
+      "prefix3": "che"
+    },
+    {
+      "id": 37,
+      "word": "lasagna",
+      "category": "food",
+      "onset": "l",
+      "rhyme": "a",
+      "length": 7,
+      "prefix3": "las"
+    },
+    {
+      "id": 38,
+      "word": "croissant",
+      "category": "food",
+      "onset": "kr",
+      "rhyme": "ant",
+      "length": 9,
+      "prefix3": "cro"
+    },
+    {
+      "id": 39,
+      "word": "burrito",
+      "category": "food",
+      "onset": "b",
+      "rhyme": "o",
+      "length": 7,
+      "prefix3": "bur"
+    },
+    {
+      "id": 40,
+      "word": "marshmallow",
+      "category": "food",
+      "onset": "m",
+      "rhyme": "o",
+      "length": 11,
+      "prefix3": "mar"
+    },
+    {
+      "id": 41,
+      "word": "watermelon",
+      "category": "food",
+      "onset": "w",
+      "rhyme": "on",
+      "length": 10,
+      "prefix3": "wat"
+    },
+    {
+      "id": 42,
+      "word": "coconut",
+      "category": "food",
+      "onset": "k",
+      "rhyme": "ut",
+      "length": 7,
+      "prefix3": "coc"
+    },
+    {
+      "id": 43,
+      "word": "cinnamon",
+      "category": "food",
+      "onset": "s",
+      "rhyme": "on",
+      "length": 8,
+      "prefix3": "cin"
+    },
+    {
+      "id": 44,
+      "word": "dumpling",
+      "category": "food",
+      "onset": "d",
+      "rhyme": "ing",
+      "length": 8,
+      "prefix3": "dum"
+    },
+    {
+      "id": 45,
+      "word": "artichoke",
+      "category": "food",
+      "onset": "a",
+      "rhyme": "oke",
+      "length": 9,
+      "prefix3": "art"
+    },
+    {
+      "id": 46,
+      "word": "blueberry",
+      "category": "food",
+      "onset": "bl",
+      "rhyme": "y",
+      "length": 9,
+      "prefix3": "blu"
+    },
+    {
+      "id": 47,
+      "word": "jalapeno",
+      "category": "food",
+      "onset": "h",
+      "rhyme": "o",
+      "length": 8,
+      "prefix3": "jal"
+    },
+    {
+      "id": 48,
+      "word": "macaron",
+      "category": "food",
+      "onset": "m",
+      "rhyme": "on",
+      "length": 7,
+      "prefix3": "mac"
+    },
+    {
+      "id": 49,
+      "word": "pistachio",
+      "category": "food",
+      "onset": "p",
+      "rhyme": "o",
+      "length": 9,
+      "prefix3": "pis"
+    },
+    {
+      "id": 50,
+      "word": "quesadilla",
+      "category": "food",
+      "onset": "k",
+      "rhyme": "a",
+      "length": 10,
+      "prefix3": "que"
+    },
+    {
+      "id": 51,
+      "word": "trombone",
+      "category": "instrument",
+      "onset": "tr",
+      "rhyme": "one",
+      "length": 8,
+      "prefix3": "tro"
+    },
+    {
+      "id": 52,
+      "word": "accordion",
+      "category": "instrument",
+      "onset": "a",
+      "rhyme": "on",
+      "length": 9,
+      "prefix3": "acc"
+    },
+    {
+      "id": 53,
+      "word": "saxophone",
+      "category": "instrument",
+      "onset": "s",
+      "rhyme": "one",
+      "length": 9,
+      "prefix3": "sax"
+    },
+    {
+      "id": 54,
+      "word": "banjo",
+      "category": "instrument",
+      "onset": "b",
+      "rhyme": "o",
+      "length": 5,
+      "prefix3": "ban"
+    },
+    {
+      "id": 55,
+      "word": "drumset",
+      "category": "instrument",
+      "onset": "dr",
+      "rhyme": "et",
+      "length": 7,
+      "prefix3": "dru"
+    },
+    {
+      "id": 56,
+      "word": "ukulele",
+      "category": "instrument",
+      "onset": "y",
+      "rhyme": "e",
+      "length": 7,
+      "prefix3": "uku"
+    },
+    {
+      "id": 57,
+      "word": "bagpipes",
+      "category": "instrument",
+      "onset": "b",
+      "rhyme": "ipes",
+      "length": 8,
+      "prefix3": "bag"
+    },
+    {
+      "id": 58,
+      "word": "xylophone",
+      "category": "instrument",
+      "onset": "z",
+      "rhyme": "one",
+      "length": 9,
+      "prefix3": "xyl"
+    },
+    {
+      "id": 59,
+      "word": "harmonica",
+      "category": "instrument",
+      "onset": "h",
+      "rhyme": "a",
+      "length": 9,
+      "prefix3": "har"
+    },
+    {
+      "id": 60,
+      "word": "tambourine",
+      "category": "instrument",
+      "onset": "t",
+      "rhyme": "een",
+      "length": 10,
+      "prefix3": "tam"
+    },
+    {
+      "id": 61,
+      "word": "cello",
+      "category": "instrument",
+      "onset": "ch",
+      "rhyme": "o",
+      "length": 5,
+      "prefix3": "cel"
+    },
+    {
+      "id": 62,
+      "word": "trumpet",
+      "category": "instrument",
+      "onset": "tr",
+      "rhyme": "et",
+      "length": 7,
+      "prefix3": "tru"
+    },
+    {
+      "id": 63,
+      "word": "clarinet",
+      "category": "instrument",
+      "onset": "kl",
+      "rhyme": "et",
+      "length": 8,
+      "prefix3": "cla"
+    },
+    {
+      "id": 64,
+      "word": "harp",
+      "category": "instrument",
+      "onset": "h",
+      "rhyme": "arp",
+      "length": 4,
+      "prefix3": "har"
+    },
+    {
+      "id": 65,
+      "word": "marimba",
+      "category": "instrument",
+      "onset": "m",
+      "rhyme": "a",
+      "length": 7,
+      "prefix3": "mar"
+    },
+    {
+      "id": 66,
+      "word": "submarine",
+      "category": "vehicle",
+      "onset": "s",
+      "rhyme": "een",
+      "length": 9,
+      "prefix3": "sub"
+    },
+    {
+      "id": 67,
+      "word": "bicycle",
+      "category": "vehicle",
+      "onset": "b",
+      "rhyme": "le",
+      "length": 7,
+      "prefix3": "bic"
+    },
+    {
+      "id": 68,
+      "word": "skateboard",
+      "category": "vehicle",
+      "onset": "sk",
+      "rhyme": "oard",
+      "length": 10,
+      "prefix3": "ska"
+    },
+    {
+      "id": 69,
+      "word": "helicopter",
+      "category": "vehicle",
+      "onset": "h",
+      "rhyme": "er",
+      "length": 10,
+      "prefix3": "hel"
+    },
+    {
+      "id": 70,
+      "word": "rollercoaster",
+      "category": "vehicle",
+      "onset": "r",
+      "rhyme": "er",
+      "length": 13,
+      "prefix3": "rol"
+    },
+    {
+      "id": 71,
+      "word": "jetski",
+      "category": "vehicle",
+      "onset": "j",
+      "rhyme": "i",
+      "length": 6,
+      "prefix3": "jet"
+    },
+    {
+      "id": 72,
+      "word": "parachute",
+      "category": "vehicle",
+      "onset": "p",
+      "rhyme": "ute",
+      "length": 9,
+      "prefix3": "par"
+    },
+    {
+      "id": 73,
+      "word": "jetpack",
+      "category": "vehicle",
+      "onset": "j",
+      "rhyme": "ack",
+      "length": 7,
+      "prefix3": "jet"
+    },
+    {
+      "id": 74,
+      "word": "hovercraft",
+      "category": "vehicle",
+      "onset": "h",
+      "rhyme": "aft",
+      "length": 10,
+      "prefix3": "hov"
+    },
+    {
+      "id": 75,
+      "word": "zeppelin",
+      "category": "vehicle",
+      "onset": "z",
+      "rhyme": "in",
+      "length": 8,
+      "prefix3": "zep"
+    },
+    {
+      "id": 76,
+      "word": "gondola",
+      "category": "vehicle",
+      "onset": "g",
+      "rhyme": "a",
+      "length": 7,
+      "prefix3": "gon"
+    },
+    {
+      "id": 77,
+      "word": "bulldozer",
+      "category": "vehicle",
+      "onset": "b",
+      "rhyme": "er",
+      "length": 9,
+      "prefix3": "bul"
+    },
+    {
+      "id": 78,
+      "word": "rickshaw",
+      "category": "vehicle",
+      "onset": "r",
+      "rhyme": "aw",
+      "length": 8,
+      "prefix3": "ric"
+    },
+    {
+      "id": 79,
+      "word": "catamaran",
+      "category": "vehicle",
+      "onset": "k",
+      "rhyme": "an",
+      "length": 9,
+      "prefix3": "cat"
+    },
+    {
+      "id": 80,
+      "word": "monorail",
+      "category": "vehicle",
+      "onset": "m",
+      "rhyme": "ail",
+      "length": 8,
+      "prefix3": "mon"
+    },
+    {
+      "id": 81,
+      "word": "lighthouse",
+      "category": "landmark_nature",
+      "onset": "l",
+      "rhyme": "ouse",
+      "length": 10,
+      "prefix3": "lig"
+    },
+    {
+      "id": 82,
+      "word": "volcano",
+      "category": "landmark_nature",
+      "onset": "v",
+      "rhyme": "o",
+      "length": 7,
+      "prefix3": "vol"
+    },
+    {
+      "id": 83,
+      "word": "glacier",
+      "category": "landmark_nature",
+      "onset": "gl",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "gla"
+    },
+    {
+      "id": 84,
+      "word": "igloo",
+      "category": "landmark_nature",
+      "onset": "i",
+      "rhyme": "oo",
+      "length": 5,
+      "prefix3": "igl"
+    },
+    {
+      "id": 85,
+      "word": "castle",
+      "category": "landmark_nature",
+      "onset": "k",
+      "rhyme": "le",
+      "length": 6,
+      "prefix3": "cas"
+    },
+    {
+      "id": 86,
+      "word": "pyramid",
+      "category": "landmark_nature",
+      "onset": "p",
+      "rhyme": "id",
+      "length": 7,
+      "prefix3": "pyr"
+    },
+    {
+      "id": 87,
+      "word": "waterfall",
+      "category": "landmark_nature",
+      "onset": "w",
+      "rhyme": "all",
+      "length": 9,
+      "prefix3": "wat"
+    },
+    {
+      "id": 88,
+      "word": "canyon",
+      "category": "landmark_nature",
+      "onset": "k",
+      "rhyme": "on",
+      "length": 6,
+      "prefix3": "can"
+    },
+    {
+      "id": 89,
+      "word": "windmill",
+      "category": "landmark_nature",
+      "onset": "w",
+      "rhyme": "ill",
+      "length": 8,
+      "prefix3": "win"
+    },
+    {
+      "id": 90,
+      "word": "observatory",
+      "category": "landmark_nature",
+      "onset": "o",
+      "rhyme": "y",
+      "length": 11,
+      "prefix3": "obs"
+    },
+    {
+      "id": 91,
+      "word": "greenhouse",
+      "category": "landmark_nature",
+      "onset": "gr",
+      "rhyme": "ouse",
+      "length": 10,
+      "prefix3": "gre"
+    },
+    {
+      "id": 92,
+      "word": "treehouse",
+      "category": "landmark_nature",
+      "onset": "tr",
+      "rhyme": "ouse",
+      "length": 9,
+      "prefix3": "tre"
+    },
+    {
+      "id": 93,
+      "word": "cathedral",
+      "category": "landmark_nature",
+      "onset": "k",
+      "rhyme": "al",
+      "length": 9,
+      "prefix3": "cat"
+    },
+    {
+      "id": 94,
+      "word": "aquarium",
+      "category": "landmark_nature",
+      "onset": "a",
+      "rhyme": "um",
+      "length": 8,
+      "prefix3": "aqu"
+    },
+    {
+      "id": 95,
+      "word": "geyser",
+      "category": "landmark_nature",
+      "onset": "g",
+      "rhyme": "er",
+      "length": 6,
+      "prefix3": "gey"
+    },
+    {
+      "id": 96,
+      "word": "lantern",
+      "category": "tool_object",
+      "onset": "l",
+      "rhyme": "ern",
+      "length": 7,
+      "prefix3": "lan"
+    },
+    {
+      "id": 97,
+      "word": "compass",
+      "category": "tool_object",
+      "onset": "k",
+      "rhyme": "as",
+      "length": 7,
+      "prefix3": "com"
+    },
+    {
+      "id": 98,
+      "word": "telescope",
+      "category": "tool_object",
+      "onset": "t",
+      "rhyme": "ope",
+      "length": 9,
+      "prefix3": "tel"
+    },
+    {
+      "id": 99,
+      "word": "headphones",
+      "category": "tool_object",
+      "onset": "h",
+      "rhyme": "ones",
+      "length": 10,
+      "prefix3": "hea"
+    },
+    {
+      "id": 100,
+      "word": "chainsaw",
+      "category": "tool_object",
+      "onset": "ch",
+      "rhyme": "aw",
+      "length": 8,
+      "prefix3": "cha"
+    },
+    {
+      "id": 101,
+      "word": "elevator",
+      "category": "tool_object",
+      "onset": "e",
+      "rhyme": "or",
+      "length": 8,
+      "prefix3": "ele"
+    },
+    {
+      "id": 102,
+      "word": "toaster",
+      "category": "tool_object",
+      "onset": "t",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "toa"
+    },
+    {
+      "id": 103,
+      "word": "trampoline",
+      "category": "tool_object",
+      "onset": "tr",
+      "rhyme": "een",
+      "length": 10,
+      "prefix3": "tra"
+    },
+    {
+      "id": 104,
+      "word": "typewriter",
+      "category": "tool_object",
+      "onset": "t",
+      "rhyme": "er",
+      "length": 10,
+      "prefix3": "typ"
+    },
+    {
+      "id": 105,
+      "word": "lawnmower",
+      "category": "tool_object",
+      "onset": "l",
+      "rhyme": "er",
+      "length": 9,
+      "prefix3": "law"
+    },
+    {
+      "id": 106,
+      "word": "blender",
+      "category": "tool_object",
+      "onset": "bl",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "ble"
+    },
+    {
+      "id": 107,
+      "word": "backpack",
+      "category": "tool_object",
+      "onset": "b",
+      "rhyme": "ack",
+      "length": 8,
+      "prefix3": "bac"
+    },
+    {
+      "id": 108,
+      "word": "anchor",
+      "category": "tool_object",
+      "onset": "a",
+      "rhyme": "or",
+      "length": 6,
+      "prefix3": "anc"
+    },
+    {
+      "id": 109,
+      "word": "clockwork",
+      "category": "tool_object",
+      "onset": "kl",
+      "rhyme": "ork",
+      "length": 9,
+      "prefix3": "clo"
+    },
+    {
+      "id": 110,
+      "word": "microscope",
+      "category": "tool_object",
+      "onset": "m",
+      "rhyme": "ope",
+      "length": 10,
+      "prefix3": "mic"
+    },
+    {
+      "id": 111,
+      "word": "hourglass",
+      "category": "tool_object",
+      "onset": "h",
+      "rhyme": "ass",
+      "length": 9,
+      "prefix3": "hou"
+    },
+    {
+      "id": 112,
+      "word": "catapult",
+      "category": "tool_object",
+      "onset": "k",
+      "rhyme": "ult",
+      "length": 8,
+      "prefix3": "cat"
+    },
+    {
+      "id": 113,
+      "word": "chandelier",
+      "category": "tool_object",
+      "onset": "sh",
+      "rhyme": "er",
+      "length": 10,
+      "prefix3": "cha"
+    },
+    {
+      "id": 114,
+      "word": "megaphone",
+      "category": "tool_object",
+      "onset": "m",
+      "rhyme": "one",
+      "length": 9,
+      "prefix3": "meg"
+    },
+    {
+      "id": 115,
+      "word": "cactus",
+      "category": "landmark_nature",
+      "onset": "k",
+      "rhyme": "us",
+      "length": 6,
+      "prefix3": "cac"
+    },
+    {
+      "id": 116,
+      "word": "snowman",
+      "category": "character",
+      "onset": "sn",
+      "rhyme": "an",
+      "length": 7,
+      "prefix3": "sno"
+    },
+    {
+      "id": 117,
+      "word": "astronaut",
+      "category": "character",
+      "onset": "a",
+      "rhyme": "aut",
+      "length": 9,
+      "prefix3": "ast"
+    },
+    {
+      "id": 118,
+      "word": "pirate",
+      "category": "character",
+      "onset": "p",
+      "rhyme": "ate",
+      "length": 6,
+      "prefix3": "pir"
+    },
+    {
+      "id": 119,
+      "word": "scarecrow",
+      "category": "character",
+      "onset": "sk",
+      "rhyme": "ow",
+      "length": 9,
+      "prefix3": "sca"
+    },
+    {
+      "id": 120,
+      "word": "sundial",
+      "category": "tool_object",
+      "onset": "s",
+      "rhyme": "al",
+      "length": 7,
+      "prefix3": "sun"
+    },
+    {
+      "id": 121,
+      "word": "giraffe",
+      "category": "animal",
+      "onset": "j",
+      "rhyme": "af",
+      "length": 7,
+      "prefix3": "gir"
+    },
+    {
+      "id": 122,
+      "word": "zebra",
+      "category": "animal",
+      "onset": "z",
+      "rhyme": "a",
+      "length": 5,
+      "prefix3": "zeb"
+    },
+    {
+      "id": 123,
+      "word": "koala",
+      "category": "animal",
+      "onset": "k",
+      "rhyme": "a",
+      "length": 5,
+      "prefix3": "koa"
+    },
+    {
+      "id": 124,
+      "word": "otter",
+      "category": "animal",
+      "onset": "o",
+      "rhyme": "er",
+      "length": 5,
+      "prefix3": "ott"
+    },
+    {
+      "id": 125,
+      "word": "beaver",
+      "category": "animal",
+      "onset": "b",
+      "rhyme": "er",
+      "length": 6,
+      "prefix3": "bea"
+    },
+    {
+      "id": 126,
+      "word": "squirrel",
+      "category": "animal",
+      "onset": "skw",
+      "rhyme": "el",
+      "length": 8,
+      "prefix3": "squ"
+    },
+    {
+      "id": 127,
+      "word": "moose",
+      "category": "animal",
+      "onset": "m",
+      "rhyme": "oose",
+      "length": 5,
+      "prefix3": "moo"
+    },
+    {
+      "id": 128,
+      "word": "rhino",
+      "category": "animal",
+      "onset": "r",
+      "rhyme": "o",
+      "length": 5,
+      "prefix3": "rhi"
+    },
+    {
+      "id": 129,
+      "word": "toucan",
+      "category": "animal",
+      "onset": "t",
+      "rhyme": "an",
+      "length": 6,
+      "prefix3": "tou"
+    },
+    {
+      "id": 130,
+      "word": "parrot",
+      "category": "animal",
+      "onset": "p",
+      "rhyme": "ot",
+      "length": 6,
+      "prefix3": "par"
+    },
+    {
+      "id": 131,
+      "word": "jellyfish",
+      "category": "animal",
+      "onset": "j",
+      "rhyme": "ish",
+      "length": 9,
+      "prefix3": "jel"
+    },
+    {
+      "id": 132,
+      "word": "seahorse",
+      "category": "animal",
+      "onset": "s",
+      "rhyme": "orse",
+      "length": 8,
+      "prefix3": "sea"
+    },
+    {
+      "id": 133,
+      "word": "crocodile",
+      "category": "animal",
+      "onset": "kr",
+      "rhyme": "ile",
+      "length": 9,
+      "prefix3": "cro"
+    },
+    {
+      "id": 134,
+      "word": "iguana",
+      "category": "animal",
+      "onset": "i",
+      "rhyme": "a",
+      "length": 6,
+      "prefix3": "igu"
+    },
+    {
+      "id": 135,
+      "word": "lemur",
+      "category": "animal",
+      "onset": "l",
+      "rhyme": "ur",
+      "length": 5,
+      "prefix3": "lem"
+    },
+    {
+      "id": 136,
+      "word": "popcorn",
+      "category": "food",
+      "onset": "p",
+      "rhyme": "orn",
+      "length": 7,
+      "prefix3": "pop"
+    },
+    {
+      "id": 137,
+      "word": "sushi",
+      "category": "food",
+      "onset": "s",
+      "rhyme": "i",
+      "length": 5,
+      "prefix3": "sus"
+    },
+    {
+      "id": 138,
+      "word": "meatball",
+      "category": "food",
+      "onset": "m",
+      "rhyme": "all",
+      "length": 8,
+      "prefix3": "mea"
+    },
+    {
+      "id": 139,
+      "word": "cupcake",
+      "category": "food",
+      "onset": "k",
+      "rhyme": "ake",
+      "length": 7,
+      "prefix3": "cup"
+    },
+    {
+      "id": 140,
+      "word": "mango",
+      "category": "food",
+      "onset": "m",
+      "rhyme": "o",
+      "length": 5,
+      "prefix3": "man"
+    },
+    {
+      "id": 141,
+      "word": "strawberry",
+      "category": "food",
+      "onset": "str",
+      "rhyme": "y",
+      "length": 10,
+      "prefix3": "str"
+    },
+    {
+      "id": 142,
+      "word": "pumpkin",
+      "category": "food",
+      "onset": "p",
+      "rhyme": "in",
+      "length": 7,
+      "prefix3": "pum"
+    },
+    {
+      "id": 143,
+      "word": "mushroom",
+      "category": "food",
+      "onset": "m",
+      "rhyme": "oom",
+      "length": 8,
+      "prefix3": "mus"
+    },
+    {
+      "id": 144,
+      "word": "omelet",
+      "category": "food",
+      "onset": "o",
+      "rhyme": "et",
+      "length": 6,
+      "prefix3": "ome"
+    },
+    {
+      "id": 145,
+      "word": "noodles",
+      "category": "food",
+      "onset": "n",
+      "rhyme": "les",
+      "length": 7,
+      "prefix3": "noo"
+    },
+    {
+      "id": 146,
+      "word": "cucumber",
+      "category": "food",
+      "onset": "kyoo",
+      "rhyme": "er",
+      "length": 8,
+      "prefix3": "cuc"
+    },
+    {
+      "id": 147,
+      "word": "eggplant",
+      "category": "food",
+      "onset": "e",
+      "rhyme": "ant",
+      "length": 8,
+      "prefix3": "egg"
+    },
+    {
+      "id": 148,
+      "word": "lollipop",
+      "category": "food",
+      "onset": "l",
+      "rhyme": "op",
+      "length": 8,
+      "prefix3": "lol"
+    },
+    {
+      "id": 149,
+      "word": "piano",
+      "category": "instrument",
+      "onset": "p",
+      "rhyme": "o",
+      "length": 5,
+      "prefix3": "pia"
+    },
+    {
+      "id": 150,
+      "word": "guitar",
+      "category": "instrument",
+      "onset": "g",
+      "rhyme": "ar",
+      "length": 6,
+      "prefix3": "gui"
+    },
+    {
+      "id": 151,
+      "word": "violin",
+      "category": "instrument",
+      "onset": "v",
+      "rhyme": "in",
+      "length": 6,
+      "prefix3": "vio"
+    },
+    {
+      "id": 152,
+      "word": "flute",
+      "category": "instrument",
+      "onset": "fl",
+      "rhyme": "ute",
+      "length": 5,
+      "prefix3": "flu"
+    },
+    {
+      "id": 153,
+      "word": "tuba",
+      "category": "instrument",
+      "onset": "t",
+      "rhyme": "a",
+      "length": 4,
+      "prefix3": "tub"
+    },
+    {
+      "id": 154,
+      "word": "gong",
+      "category": "instrument",
+      "onset": "g",
+      "rhyme": "ong",
+      "length": 4,
+      "prefix3": "gon"
+    },
+    {
+      "id": 155,
+      "word": "bongos",
+      "category": "instrument",
+      "onset": "b",
+      "rhyme": "os",
+      "length": 6,
+      "prefix3": "bon"
+    },
+    {
+      "id": 156,
+      "word": "maracas",
+      "category": "instrument",
+      "onset": "m",
+      "rhyme": "as",
+      "length": 7,
+      "prefix3": "mar"
+    },
+    {
+      "id": 157,
+      "word": "kazoo",
+      "category": "instrument",
+      "onset": "k",
+      "rhyme": "oo",
+      "length": 5,
+      "prefix3": "kaz"
+    },
+    {
+      "id": 158,
+      "word": "triangle",
+      "category": "instrument",
+      "onset": "tr",
+      "rhyme": "le",
+      "length": 8,
+      "prefix3": "tri"
+    },
+    {
+      "id": 159,
+      "word": "tractor",
+      "category": "vehicle",
+      "onset": "tr",
+      "rhyme": "or",
+      "length": 7,
+      "prefix3": "tra"
+    },
+    {
+      "id": 160,
+      "word": "ambulance",
+      "category": "vehicle",
+      "onset": "a",
+      "rhyme": "ance",
+      "length": 9,
+      "prefix3": "amb"
+    },
+    {
+      "id": 161,
+      "word": "sailboat",
+      "category": "vehicle",
+      "onset": "s",
+      "rhyme": "oat",
+      "length": 8,
+      "prefix3": "sai"
+    },
+    {
+      "id": 162,
+      "word": "canoe",
+      "category": "vehicle",
+      "onset": "k",
+      "rhyme": "oo",
+      "length": 5,
+      "prefix3": "can"
+    },
+    {
+      "id": 163,
+      "word": "sled",
+      "category": "vehicle",
+      "onset": "sl",
+      "rhyme": "ed",
+      "length": 4,
+      "prefix3": "sle"
+    },
+    {
+      "id": 164,
+      "word": "rocket",
+      "category": "vehicle",
+      "onset": "r",
+      "rhyme": "et",
+      "length": 6,
+      "prefix3": "roc"
+    },
+    {
+      "id": 165,
+      "word": "scooter",
+      "category": "vehicle",
+      "onset": "sk",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "sco"
+    },
+    {
+      "id": 166,
+      "word": "firetruck",
+      "category": "vehicle",
+      "onset": "f",
+      "rhyme": "uck",
+      "length": 9,
+      "prefix3": "fir"
+    },
+    {
+      "id": 167,
+      "word": "tricycle",
+      "category": "vehicle",
+      "onset": "tr",
+      "rhyme": "le",
+      "length": 8,
+      "prefix3": "tri"
+    },
+    {
+      "id": 168,
+      "word": "snowplow",
+      "category": "vehicle",
+      "onset": "sn",
+      "rhyme": "ow",
+      "length": 8,
+      "prefix3": "sno"
+    },
+    {
+      "id": 169,
+      "word": "unicycle",
+      "category": "vehicle",
+      "onset": "y",
+      "rhyme": "le",
+      "length": 8,
+      "prefix3": "uni"
+    },
+    {
+      "id": 170,
+      "word": "blimp",
+      "category": "vehicle",
+      "onset": "bl",
+      "rhyme": "imp",
+      "length": 5,
+      "prefix3": "bli"
+    },
+    {
+      "id": 171,
+      "word": "bridge",
+      "category": "landmark_nature",
+      "onset": "br",
+      "rhyme": "idge",
+      "length": 6,
+      "prefix3": "bri"
+    },
+    {
+      "id": 172,
+      "word": "fountain",
+      "category": "landmark_nature",
+      "onset": "f",
+      "rhyme": "ain",
+      "length": 8,
+      "prefix3": "fou"
+    },
+    {
+      "id": 173,
+      "word": "island",
+      "category": "landmark_nature",
+      "onset": "i",
+      "rhyme": "and",
+      "length": 6,
+      "prefix3": "isl"
+    },
+    {
+      "id": 174,
+      "word": "iceberg",
+      "category": "landmark_nature",
+      "onset": "i",
+      "rhyme": "erg",
+      "length": 7,
+      "prefix3": "ice"
+    },
+    {
+      "id": 175,
+      "word": "cave",
+      "category": "landmark_nature",
+      "onset": "k",
+      "rhyme": "ave",
+      "length": 4,
+      "prefix3": "cav"
+    },
+    {
+      "id": 176,
+      "word": "meadow",
+      "category": "landmark_nature",
+      "onset": "m",
+      "rhyme": "ow",
+      "length": 6,
+      "prefix3": "mea"
+    },
+    {
+      "id": 177,
+      "word": "lagoon",
+      "category": "landmark_nature",
+      "onset": "l",
+      "rhyme": "oon",
+      "length": 6,
+      "prefix3": "lag"
+    },
+    {
+      "id": 178,
+      "word": "tornado",
+      "category": "landmark_nature",
+      "onset": "t",
+      "rhyme": "o",
+      "length": 7,
+      "prefix3": "tor"
+    },
+    {
+      "id": 179,
+      "word": "rainbow",
+      "category": "landmark_nature",
+      "onset": "r",
+      "rhyme": "ow",
+      "length": 7,
+      "prefix3": "rai"
+    },
+    {
+      "id": 180,
+      "word": "windsock",
+      "category": "landmark_nature",
+      "onset": "w",
+      "rhyme": "ock",
+      "length": 8,
+      "prefix3": "win"
+    },
+    {
+      "id": 181,
+      "word": "pagoda",
+      "category": "landmark_nature",
+      "onset": "p",
+      "rhyme": "a",
+      "length": 6,
+      "prefix3": "pag"
+    },
+    {
+      "id": 182,
+      "word": "fortress",
+      "category": "landmark_nature",
+      "onset": "f",
+      "rhyme": "ess",
+      "length": 8,
+      "prefix3": "for"
+    },
+    {
+      "id": 183,
+      "word": "umbrella",
+      "category": "tool_object",
+      "onset": "u",
+      "rhyme": "a",
+      "length": 8,
+      "prefix3": "umb"
+    },
+    {
+      "id": 184,
+      "word": "hammer",
+      "category": "tool_object",
+      "onset": "h",
+      "rhyme": "er",
+      "length": 6,
+      "prefix3": "ham"
+    },
+    {
+      "id": 185,
+      "word": "ladder",
+      "category": "tool_object",
+      "onset": "l",
+      "rhyme": "er",
+      "length": 6,
+      "prefix3": "lad"
+    },
+    {
+      "id": 186,
+      "word": "scissors",
+      "category": "tool_object",
+      "onset": "s",
+      "rhyme": "ors",
+      "length": 8,
+      "prefix3": "sci"
+    },
+    {
+      "id": 187,
+      "word": "wheelbarrow",
+      "category": "tool_object",
+      "onset": "w",
+      "rhyme": "ow",
+      "length": 11,
+      "prefix3": "whe"
+    },
+    {
+      "id": 188,
+      "word": "kettle",
+      "category": "tool_object",
+      "onset": "k",
+      "rhyme": "le",
+      "length": 6,
+      "prefix3": "ket"
+    },
+    {
+      "id": 189,
+      "word": "magnet",
+      "category": "tool_object",
+      "onset": "m",
+      "rhyme": "et",
+      "length": 6,
+      "prefix3": "mag"
+    },
+    {
+      "id": 190,
+      "word": "balloon",
+      "category": "tool_object",
+      "onset": "b",
+      "rhyme": "oon",
+      "length": 7,
+      "prefix3": "bal"
+    },
+    {
+      "id": 191,
+      "word": "mailbox",
+      "category": "tool_object",
+      "onset": "m",
+      "rhyme": "ox",
+      "length": 7,
+      "prefix3": "mai"
+    },
+    {
+      "id": 192,
+      "word": "shovel",
+      "category": "tool_object",
+      "onset": "sh",
+      "rhyme": "el",
+      "length": 6,
+      "prefix3": "sho"
+    },
+    {
+      "id": 193,
+      "word": "stapler",
+      "category": "tool_object",
+      "onset": "st",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "sta"
+    },
+    {
+      "id": 194,
+      "word": "flashlight",
+      "category": "tool_object",
+      "onset": "fl",
+      "rhyme": "ight",
+      "length": 10,
+      "prefix3": "fla"
+    },
+    {
+      "id": 195,
+      "word": "birdcage",
+      "category": "tool_object",
+      "onset": "b",
+      "rhyme": "age",
+      "length": 8,
+      "prefix3": "bir"
+    },
+    {
+      "id": 196,
+      "word": "drawbridge",
+      "category": "tool_object",
+      "onset": "dr",
+      "rhyme": "idge",
+      "length": 10,
+      "prefix3": "dra"
+    },
+    {
+      "id": 197,
+      "word": "sombrero",
+      "category": "apparel_gear",
+      "onset": "s",
+      "rhyme": "o",
+      "length": 8,
+      "prefix3": "som"
+    },
+    {
+      "id": 198,
+      "word": "mitten",
+      "category": "apparel_gear",
+      "onset": "m",
+      "rhyme": "en",
+      "length": 6,
+      "prefix3": "mit"
+    },
+    {
+      "id": 199,
+      "word": "helmet",
+      "category": "apparel_gear",
+      "onset": "h",
+      "rhyme": "et",
+      "length": 6,
+      "prefix3": "hel"
+    },
+    {
+      "id": 200,
+      "word": "goggles",
+      "category": "apparel_gear",
+      "onset": "g",
+      "rhyme": "les",
+      "length": 7,
+      "prefix3": "gog"
+    },
+    {
+      "id": 201,
+      "word": "sneaker",
+      "category": "apparel_gear",
+      "onset": "sn",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "sne"
+    },
+    {
+      "id": 202,
+      "word": "necktie",
+      "category": "apparel_gear",
+      "onset": "n",
+      "rhyme": "ie",
+      "length": 7,
+      "prefix3": "nec"
+    },
+    {
+      "id": 203,
+      "word": "crown",
+      "category": "apparel_gear",
+      "onset": "kr",
+      "rhyme": "own",
+      "length": 5,
+      "prefix3": "cro"
+    },
+    {
+      "id": 204,
+      "word": "apron",
+      "category": "apparel_gear",
+      "onset": "a",
+      "rhyme": "on",
+      "length": 5,
+      "prefix3": "apr"
+    },
+    {
+      "id": 205,
+      "word": "poncho",
+      "category": "apparel_gear",
+      "onset": "p",
+      "rhyme": "o",
+      "length": 6,
+      "prefix3": "pon"
+    },
+    {
+      "id": 206,
+      "word": "scarf",
+      "category": "apparel_gear",
+      "onset": "sk",
+      "rhyme": "arf",
+      "length": 5,
+      "prefix3": "sca"
+    },
+    {
+      "id": 207,
+      "word": "kimono",
+      "category": "apparel_gear",
+      "onset": "k",
+      "rhyme": "o",
+      "length": 6,
+      "prefix3": "kim"
+    },
+    {
+      "id": 208,
+      "word": "tiara",
+      "category": "apparel_gear",
+      "onset": "t",
+      "rhyme": "a",
+      "length": 5,
+      "prefix3": "tia"
+    },
+    {
+      "id": 209,
+      "word": "snorkel",
+      "category": "apparel_gear",
+      "onset": "sn",
+      "rhyme": "el",
+      "length": 7,
+      "prefix3": "sno"
+    },
+    {
+      "id": 210,
+      "word": "slippers",
+      "category": "apparel_gear",
+      "onset": "sl",
+      "rhyme": "ers",
+      "length": 8,
+      "prefix3": "sli"
+    },
+    {
+      "id": 211,
+      "word": "raincoat",
+      "category": "apparel_gear",
+      "onset": "r",
+      "rhyme": "oat",
+      "length": 8,
+      "prefix3": "rai"
+    },
+    {
+      "id": 212,
+      "word": "earmuffs",
+      "category": "apparel_gear",
+      "onset": "ee",
+      "rhyme": "uffs",
+      "length": 8,
+      "prefix3": "ear"
+    },
+    {
+      "id": 213,
+      "word": "suspenders",
+      "category": "apparel_gear",
+      "onset": "s",
+      "rhyme": "ers",
+      "length": 10,
+      "prefix3": "sus"
+    },
+    {
+      "id": 214,
+      "word": "overalls",
+      "category": "apparel_gear",
+      "onset": "o",
+      "rhyme": "alls",
+      "length": 8,
+      "prefix3": "ove"
+    },
+    {
+      "id": 215,
+      "word": "sunglasses",
+      "category": "apparel_gear",
+      "onset": "s",
+      "rhyme": "es",
+      "length": 10,
+      "prefix3": "sun"
+    },
+    {
+      "id": 216,
+      "word": "bowtie",
+      "category": "apparel_gear",
+      "onset": "b",
+      "rhyme": "ie",
+      "length": 6,
+      "prefix3": "bow"
+    },
+    {
+      "id": 217,
+      "word": "wizard",
+      "category": "character",
+      "onset": "w",
+      "rhyme": "ard",
+      "length": 6,
+      "prefix3": "wiz"
+    },
+    {
+      "id": 218,
+      "word": "mermaid",
+      "category": "character",
+      "onset": "m",
+      "rhyme": "aid",
+      "length": 7,
+      "prefix3": "mer"
+    },
+    {
+      "id": 219,
+      "word": "knight",
+      "category": "character",
+      "onset": "n",
+      "rhyme": "ite",
+      "length": 6,
+      "prefix3": "kni"
+    },
+    {
+      "id": 220,
+      "word": "robot",
+      "category": "character",
+      "onset": "r",
+      "rhyme": "ot",
+      "length": 5,
+      "prefix3": "rob"
+    },
+    {
+      "id": 221,
+      "word": "clown",
+      "category": "character",
+      "onset": "kl",
+      "rhyme": "own",
+      "length": 5,
+      "prefix3": "clo"
+    },
+    {
+      "id": 222,
+      "word": "ninja",
+      "category": "character",
+      "onset": "n",
+      "rhyme": "a",
+      "length": 5,
+      "prefix3": "nin"
+    },
+    {
+      "id": 223,
+      "word": "cowboy",
+      "category": "character",
+      "onset": "k",
+      "rhyme": "oy",
+      "length": 6,
+      "prefix3": "cow"
+    },
+    {
+      "id": 224,
+      "word": "chef",
+      "category": "character",
+      "onset": "sh",
+      "rhyme": "ef",
+      "length": 4,
+      "prefix3": "che"
+    },
+    {
+      "id": 225,
+      "word": "vampire",
+      "category": "character",
+      "onset": "v",
+      "rhyme": "ire",
+      "length": 7,
+      "prefix3": "vam"
+    },
+    {
+      "id": 226,
+      "word": "juggler",
+      "category": "character",
+      "onset": "j",
+      "rhyme": "er",
+      "length": 7,
+      "prefix3": "jug"
+    },
+    {
+      "id": 227,
+      "word": "mummy",
+      "category": "character",
+      "onset": "m",
+      "rhyme": "y",
+      "length": 5,
+      "prefix3": "mum"
+    },
+    {
+      "id": 228,
+      "word": "viking",
+      "category": "character",
+      "onset": "v",
+      "rhyme": "ing",
+      "length": 6,
+      "prefix3": "vik"
+    }
+  ]
+}
