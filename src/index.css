@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-arcade-bg: #0b1020;
+  --color-arcade-surface: #151b33;
+  --color-arcade-ink: #e6e9f2;
+  --color-arcade-muted: #9aa3c0;
+  --color-arcade-good: #34d399;
+  --color-arcade-bad: #f87171;
+  --color-arcade-accent: #818cf8;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-arcade-bg);
+  color: var(--color-arcade-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

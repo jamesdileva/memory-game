@@ -1,31 +1,82 @@
 import { useEffect, useState } from "react";
+import wordBankJson from "./assets/wordBank.json";
+import type { AppSettings, WordBank } from "./types/game";
 import { ensureInitialized, getSettings } from "./db/repository";
+import { ModeSelector, type GameConfig } from "./components/ModeSelector";
+import { GameScreen } from "./components/GameScreen";
+
+const wordBank = wordBankJson as unknown as WordBank;
+
+type Screen = "boot" | "menu" | "game";
 
 function App() {
-  const [status, setStatus] = useState("initializing database…");
+  const [screen, setScreen] = useState<Screen>("boot");
+  const [settings, setSettings] = useState<AppSettings | null>(null);
+  const [config, setConfig] = useState<GameConfig | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
+    let cancelled = false;
     ensureInitialized()
       .then(async () => {
-        const settings = await getSettings();
-        setStatus(`database ready — input style: ${settings.preferredInputStyle}`);
+        const loaded = await getSettings();
+        if (cancelled) return;
+        setSettings(loaded);
+        setScreen("menu");
       })
-      .catch((err: unknown) => setStatus(`database error: ${String(err)}`));
+      .catch((err: unknown) => {
+        if (cancelled) return;
+        setError(err instanceof Error ? err.message : String(err));
+      });
+    return () => {
+      cancelled = true;
+    };
   }, []);
+
+  if (screen === "game" && config && settings) {
+    return (
+      <GameScreen
+        mode={config.mode}
+        wordCount={config.wordCount}
+        inputStyle={config.inputStyle}
+        settings={settings}
+        bank={wordBank}
+        onExit={() => setScreen("menu")}
+      />
+    );
+  }
+
+  if (screen === "menu" && settings) {
+    return (
+      <ModeSelector
+        settings={settings}
+        onStart={(next) => {
+          setConfig(next);
+          setScreen("game");
+        }}
+      />
+    );
+  }
 
   return (
     <main
-      style={{
-        minHeight: "100vh",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        fontFamily: "system-ui, sans-serif",
-        background: "#0b1020",
-        color: "#e6e9f2",
-      }}
+      data-testid="app-boot"
+      className="flex min-h-screen items-center justify-center p-8"
     >
-      <h1>{status}</h1>
+      {error ? (
+        <div className="text-center">
+          <p className="text-xl font-semibold text-arcade-bad">
+            Database error
+          </p>
+          <p data-testid="app-error" className="mt-2 text-arcade-muted">
+            {error}
+          </p>
+        </div>
+      ) : (
+        <p className="animate-pulse text-xl text-arcade-muted">
+          Initializing database…
+        </p>
+      )}
     </main>
   );
 }

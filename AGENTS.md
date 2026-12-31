@@ -6,7 +6,7 @@ Guidance for AI agents working in this repository. Follow the workflow below for
 
 A Windows-only desktop working-memory training game ("Working Memory Arcade") that drills the 3–5 chunk focus of attention via timed study → look-away → recall loops.
 
-- **Stack:** Tauri v2 (Rust shell) + React 18 + TypeScript + Vite + Tailwind CSS.
+- **Stack:** Tauri v2 (Rust shell) + React 19 + TypeScript + Vite 8 + Tailwind CSS v4.
 - **Persistence:** SQLite via `@tauri-apps/plugin-sql` (`memory_arcade.db` in the OS app data dir).
 - **Modes:** Fixed Sprint (3/4/5 words), Streak Ladder, Note Highway (rhythm), Voice & Tap input styles, Real-Life Practice drills.
 - **Target platform:** Windows 11 only (WebView2).
@@ -60,11 +60,13 @@ If a check is not yet wired up (repo still pre-scaffold), say so explicitly inst
 ## Repo / Environment Facts
 
 - Git repo root: this directory. Remote: `https://github.com/jamesdileva/memory-game` (public).
-- Current state: Tauri v2 scaffold is in place (React 19 + TypeScript + Vite 8 template, `tauri-plugin-sql` with the `sqlite` feature, identifier `com.workingmemory.arcade`). The word bank lives at `src/assets/wordBank.json`. Sprint order continues at `architecture-tauri-sqlite.md` §6 (item 2: database).
+- Current state: Sprints 0–4 complete and pushed — Tauri v2 scaffold (React 19 + TypeScript + Vite 8, `tauri-plugin-sql` sqlite, identifier `com.workingmemory.arcade`), SQLite migration + typed repository layer + boot check, pure game engine with unit tests, and the core game-loop UI (StudyReveal, RecallInput with prefix/full-type/tap-grid, ModeSelector, FeedbackPanel, GameScreen orchestrator with persistence, ladder wiring, and fatigue guard). Tailwind v4 is wired (`src/index.css` `@theme` tokens `arcade-*`); UI uses those classes. Word bank: `src/assets/wordBank.json` (228 words).
+- Tests: vitest + jsdom + @testing-library/react; config in `vite.config.ts` (`globals: true` is required for RTL auto-cleanup). Engine tests in `src/engine/__tests__/`, component tests in `src/components/__tests__/` (eslint grants node globals only to `src/engine/__tests__/**` and `src/test/**`; component tests must use browser globals). `src/components/__tests__/fixtures.ts` holds the synthetic 10-word bank used by GameScreen/RecallInput tests; GameScreen tests mock `src/db/repository` via `vi.mock("../../db/repository", ...)`.
+- Sprint order continues at `architecture-tauri-sqlite.md` §6 (next: Sprint 5 — Note Highway rhythm mode + stats dashboard, `NoteHighwayCanvas.tsx` / `StatsDashboard.tsx`).
 - Template versions differ from the architecture doc (React 19 vs 18); the newer template versions win, per §8 ("check current template versions when scaffolding").
 
 ## Known Caveats (from the docs)
 
-- Voice input via Web Speech API is unproven in WebView2 — spike it before committing to it; keyboard and tap input ship first.
+- Voice input via Web Speech API is unproven in WebView2 — spike it before committing to it; keyboard and tap input ship first. `RecallInput` currently falls back to text mode when `inputStyle === "voice"`, and ModeSelector disables the voice option until the spike lands.
 - `onset`/`rhyme` tags are rough spelling-based hints, not pronunciation-accurate.
 - Migrations live in `src-tauri/migrations/`; retry rounds use fresh words; carryover detection reads the last 2 rows of `rounds`.
