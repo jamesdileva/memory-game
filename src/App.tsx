@@ -1,4 +1,18 @@
+import { useEffect, useState } from "react";
+import { ensureInitialized, getSettings } from "./db/repository";
+
 function App() {
+  const [status, setStatus] = useState("initializing database…");
+
+  useEffect(() => {
+    ensureInitialized()
+      .then(async () => {
+        const settings = await getSettings();
+        setStatus(`database ready — input style: ${settings.preferredInputStyle}`);
+      })
+      .catch((err: unknown) => setStatus(`database error: ${String(err)}`));
+  }, []);
+
   return (
     <main
       style={{
@@ -11,7 +25,7 @@ function App() {
         color: "#e6e9f2",
       }}
     >
-      <h1>Working Memory Arcade — scaffold OK</h1>
+      <h1>{status}</h1>
     </main>
   );
 }
