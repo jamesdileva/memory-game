@@ -17,7 +17,7 @@ A Windows-only desktop working-memory training game ("Working Memory Arcade") th
 |---|---|
 | `working-memory-arcade-design.md` | Game rules, cognitive-science rationale, mode definitions, build order. |
 | `architecture-tauri-sqlite.md` | Technical blueprint: directory structure, SQLite schema (`001_init.sql`), engine algorithms (word generator, streak ladder, grader, rhythm engine), implementation checklist. |
-| `wordBank.json` | 228 concrete nouns across 8 categories, each tagged with `onset`, `rhyme`, `length`, `prefix3` for phonetic filtering. |
+| `src/assets/wordBank.json` | 228 concrete nouns across 8 categories, each tagged with `onset`, `rhyme`, `length`, `prefix3` for phonetic filtering. |
 
 When a decision conflicts between the two design docs, the **architecture doc wins for technical details** and the **design doc wins for gameplay rules**; flag the conflict to the user.
 
@@ -60,8 +60,8 @@ If a check is not yet wired up (repo still pre-scaffold), say so explicitly inst
 ## Repo / Environment Facts
 
 - Git repo root: this directory. Remote: `https://github.com/jamesdileva/memory-game` (public).
-- Current state: **documentation + word bank only** — the Tauri scaffold (`src/`, `src-tauri/`, `package.json`) has not been created yet. The first implementation task is the scaffold described in `architecture-tauri-sqlite.md` §6 (item 1: `npm create tauri-app@latest ... -- --template react-ts`).
-- `wordBank.json` will move to `src/assets/wordBank.json` when the scaffold is created; update imports and this table accordingly.
+- Current state: Tauri v2 scaffold is in place (React 19 + TypeScript + Vite 8 template, `tauri-plugin-sql` with the `sqlite` feature, identifier `com.workingmemory.arcade`). The word bank lives at `src/assets/wordBank.json`. Sprint order continues at `architecture-tauri-sqlite.md` §6 (item 2: database).
+- Template versions differ from the architecture doc (React 19 vs 18); the newer template versions win, per §8 ("check current template versions when scaffolding").
 
 ## Known Caveats (from the docs)
 
